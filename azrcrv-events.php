@@ -3,7 +3,7 @@
  * ------------------------------------------------------------------------------
  * Plugin Name:		Events
  * Description:		Create events and display in shortcode or widget.
- * Version:			2.0.1
+ * Version:			2.0.2
  * Requires CP:		1.0
  * Requires PHP:	8.2
  * Author:			azurecurve

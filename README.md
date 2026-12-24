@@ -60,6 +60,10 @@ Not unless you've explicitly opted in via the "Delete event data on uninstall" c
 
 ## Changelog
 
+### [Version 2.0.2](https://github.com/azurecurve/azrcrv-events/releases/tag/v2.0.2)
+
+* Update UpdateClient.class.php to 2.6.0.
+
 ### [Version 2.0.1](https://github.com/azurecurve/azrcrv-events/releases/tag/v2.0.1)
 
 * Update settings page and instructions to clarify purpose of fields.
